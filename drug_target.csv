@@ -1,0 +1,51 @@
+﻿Drug_ID,Drug_Name,Target_Protein,Disease,Interaction_Score
+1,Aspirin,COX-1,Pain,0.91
+2,Metformin,AMPK,Diabetes,0.89
+3,Ibuprofen,COX-2,Arthritis,0.87
+4,Erlotinib,EGFR,Lung Cancer,0.95
+5,Imatinib,BCR-ABL,Leukemia,0.96
+6,Gefitinib,EGFR,Lung Cancer,0.94
+7,Sorafenib,VEGFR,Liver Cancer,0.93
+8,Sunitinib,PDGFR,Renal Cancer,0.92
+9,Tamoxifen,Estrogen Receptor,Breast Cancer,0.94
+10,Letrozole,Aromatase,Breast Cancer,0.91
+11,Osimertinib,EGFR,Lung Cancer,0.98
+12,Crizotinib,ALK,Non-Small Cell Lung Cancer,0.95
+13,Rituximab,CD20,Lymphoma,0.97
+14,Trastuzumab,HER2,Breast Cancer,0.98
+15,Bevacizumab,VEGF,Colorectal Cancer,0.94
+16,Dabrafenib,BRAF,Melanoma,0.96
+17,Vemurafenib,BRAF,Melanoma,0.95
+18,Pembrolizumab,PD-1,Melanoma,0.99
+19,Nivolumab,PD-1,Lung Cancer,0.98
+20,Atezolizumab,PD-L1,Bladder Cancer,0.96
+21,Warfarin,Vitamin K Epoxide Reductase,Thrombosis,0.92
+22,Clopidogrel,P2Y12,Heart Disease,0.91
+23,Atorvastatin,HMG-CoA Reductase,High Cholesterol,0.95
+24,Rosuvastatin,HMG-CoA Reductase,High Cholesterol,0.96
+25,Lisinopril,ACE,Hypertension,0.9
+26,Losartan,AT1 Receptor,Hypertension,0.91
+27,Amlodipine,Calcium Channel,Hypertension,0.89
+28,Propranolol,Beta-1 Receptor,Hypertension,0.88
+29,Salbutamol,Beta-2 Receptor,Asthma,0.93
+30,Montelukast,CysLT1 Receptor,Asthma,0.91
+31,Fluoxetine,Serotonin Transporter,Depression,0.94
+32,Sertraline,Serotonin Transporter,Depression,0.93
+33,Diazepam,GABA-A Receptor,Anxiety,0.92
+34,Morphine,Mu Opioid Receptor,Chronic Pain,0.95
+35,Codeine,Mu Opioid Receptor,Pain,0.9
+36,Digoxin,Na+/K+ ATPase,Heart Failure,0.94
+37,Furosemide,NKCC2,Edema,0.91
+38,Spironolactone,Aldosterone Receptor,Heart Failure,0.92
+39,Levothyroxine,Thyroid Hormone Receptor,Hypothyroidism,0.97
+40,Insulin,Insulin Receptor,Diabetes,0.99
+41,Sitagliptin,DPP-4,Type 2 Diabetes,0.94
+42,Empagliflozin,SGLT2,Type 2 Diabetes,0.96
+43,Canagliflozin,SGLT2,Type 2 Diabetes,0.95
+44,Hydroxychloroquine,TLR7,Lupus,0.89
+45,Methotrexate,DHFR,Rheumatoid Arthritis,0.94
+46,Allopurinol,Xanthine Oxidase,Gout,0.96
+47,Colchicine,Tubulin,Gout,0.92
+48,Acyclovir,Viral DNA Polymerase,Herpes,0.97
+49,Remdesivir,RNA Polymerase,COVID-19,0.94
+50,Doxycycline,30S Ribosomal Subunit,Bacterial Infection,0.93
