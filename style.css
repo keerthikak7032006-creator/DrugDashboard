@@ -1,0 +1,47 @@
+body {
+    font-family: Arial;
+    background-color: #eaf6ff;
+    text-align: center;
+    padding: 50px;
+}
+
+
+.container {
+    background:white;
+    width:500px;
+    margin:auto;
+    padding:30px;
+    border-radius:15px;
+}
+
+
+h1 {
+    color:#003366;
+}
+
+
+input {
+    width:300px;
+    padding:12px;
+}
+
+
+button {
+    padding:12px 30px;
+    background:#0077cc;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+
+table {
+    margin:auto;
+    border-collapse:collapse;
+}
+
+
+td,th {
+    border:1px solid black;
+    padding:10px;
+}
